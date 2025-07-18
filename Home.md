@@ -1,1 +1,1 @@
-Welcome to the sample wiki!
+ボタンを押すと**推し**が表示されます。
